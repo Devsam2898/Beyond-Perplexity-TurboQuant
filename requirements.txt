@@ -1,0 +1,13 @@
+torch
+torchvision
+torchaudio
+transformers>=4.43.0
+huggingface_hub
+accelerate
+scipy
+numpy
+sentencepiece
+tiktoken
+protobuf
+jupyter
+modal
